@@ -52,6 +52,7 @@ German is the default language (`default_lang: de`), English is secondary. This 
   - `img_baseurl.rb` rewrites bare `src="/..."` attributes in rendered HTML output to include `site.baseurl`, since not all image references go through Liquid's `relative_url` filter.
   - `early_publications.rb` drops publications dated in the future from the collection unless they carry `early: true` (accepted, not yet published papers that should be listed under their real date straight away). Theses are not affected.
   - `project_sort_title.rb` derives `sort_title` on every project (title minus a leading `Projekt`/`Project`, with or without a colon) so the listings can sort projects by the name that distinguishes them rather than clumping a third of them under P.
+  - `organisation_links.rb` provides the `link_organisations` filter: `_layouts/project.html` uses it to link the partners and funders named in the phases' free text to their `url` in `_data/partners.yml` / `_data/funders.yml` (matched by name or `aliases`).
   - `project_team.rb` resolves the projects' `team:` lists (see *Project team* below).
 
 ### Content collections

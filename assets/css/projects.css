@@ -262,6 +262,10 @@
   line-height: 1.5;
 }
 
+.project-fact dd a i {
+  font-size: 0.7em;
+}
+
 /* ------------------------------------------------------------ team box
    Only on projects with a `team:` list (_includes/project-team.html): the
    text keeps its reading width, the box sits at its side and moves below
