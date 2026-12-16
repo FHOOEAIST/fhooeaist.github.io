@@ -9,9 +9,9 @@ projects:
   - title: Bambi
     laufzeitStart: 01.04.2022
     laufzeitEnd: 30.04.2025
-    partner: FH OÖ Media Interaction LabBüro für Wildökologie und Forstwirtschaft
-      e.UUmweltdata GmbHViewCopter e.U.Landes-Jagdverbände Niederösterreich,
-      Oberösterreich und Tirol
+    partner: FH OÖ Media Interaction Lab, Büro für Wildökologie und Forstwirtschaft
+      e.U., Umweltdata GmbH, ViewCopter e.U., Landesjagdverband Niederösterreich,
+      Landesjagdverband Oberösterreich, Landesjagdverband Tirol
     foerdergeber: Österreichische Forschungsförderungsgesellschaft FFG – AI4Green
 category: cv
 team:

@@ -4,7 +4,9 @@
 # counts for a funder when any phase's `foerdergeber` contains one of them
 # (case-sensitive, so list spelling variants). `flag` additionally matches a
 # boolean project front-matter field (eu_funded). Funders are sorted by the
-# number of projects; one without any project is left out.
+# number of projects; one without any project is left out. The project pages
+# link the longest alias (or name) found in a phase's `foerdergeber` to the
+# funder's `url` (_plugins/organisation_links.rb), so also list the full names.
 #
 #   name_de / name_en             — shown name
 #   url                           — funder's website
@@ -18,7 +20,7 @@
   name_en: Austrian Research Promotion Agency (FFG)
   url: https://www.ffg.at/
   logo: /assets/images/funders/ffg.svg
-  aliases: ["FFG", "Forschungsförderungsgesellschaft", "Fördergesellschaft"]
+  aliases: ["FFG", "Forschungsförderungsgesellschaft", "Fördergesellschaft", "Österreichische Forschungsförderungsgesellschaft FFG", "Österreichische Forschungsförderungsgesellschaft", "Österreichische Fördergesellschaft (FFG)", "Austrian Research Promotion Agency FFG"]
   programmes_de: u. a. Basisprogramm, Innovationsscheck, Kleinprojekte, COMET, KIRAS, AI4Green, Digital Health
   programmes_en: e.g. General Programme, Innovation Voucher, small projects, COMET, KIRAS, AI4Green, Digital Health
 
