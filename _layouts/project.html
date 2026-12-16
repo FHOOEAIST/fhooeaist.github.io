@@ -120,7 +120,7 @@ css: projects
           {% if proj.partner and proj.partner != "" %}
           <div class="project-fact">
             <dt><i class="fas fa-handshake" aria-hidden="true"></i>Partner</dt>
-            <dd>{{ proj.partner }}</dd>
+            <dd>{{ proj.partner | link_organisations: site.data.partners }}</dd>
           </div>
           {% endif %}
           {% if proj.dissertant %}
@@ -132,7 +132,7 @@ css: projects
           {% if proj.foerdergeber %}
           <div class="project-fact">
             <dt><i class="fas fa-coins" aria-hidden="true"></i>{% if en %}Funding{% else %}Fördergeber{% endif %}</dt>
-            <dd>{{ proj.foerdergeber }}</dd>
+            <dd>{{ proj.foerdergeber | link_organisations: site.data.funders }}</dd>
           </div>
           {% endif %}
         </dl>

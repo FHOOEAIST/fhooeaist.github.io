@@ -1,10 +1,14 @@
 # Project partners, shown as the infinite logo carousel on the home page
 # (_includes/home/partners-funders.html). Collected from the free-text
 # `partner` of the project phases, de-duplicated and split into single
-# organisations. Private individuals and FH OÖ's own units are left out.
+# organisations. The project pages link the partners named there to their `url`
+# (_plugins/organisation_links.rb), with or without a logo.
+# Private individuals and FH OÖ's own units are left out.
 #
 #   name  — required; alt text of the logo
-#   url   — partner's website; the tile links there
+#   url   — partner's website; the tile and the project pages link there
+#   aliases — optional, other spellings used in the projects' `partner` text,
+#           so that the project pages recognise the partner there
 #   logo  — required to be shown (partners without a logo are left out); set by scripts/fetch_partner_logos.py
 #           (/assets/images/partners/<file>); check every crawled logo;
 #           white logos for dark backgrounds are recoloured to black
@@ -21,6 +25,7 @@
   url: https://506.ai/
   logo: /assets/images/partners/506-data-and-performance-gmbh.svg
 - name: AGES – Österreichische Agentur für Gesundheit und Ernährungssicherheit
+  aliases: ["Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH"]
   url: https://www.ages.at/
   logo: /assets/images/partners/ages-oesterreichische-agentur-fuer-gesundheit-und-ernaehrung.png
 - name: Aicher IT-Consulting GmbH
@@ -63,23 +68,26 @@
   url: https://www.calpana.com/
   logo: /assets/images/partners/calpana-business-consulting-gmbh.png
 - name: CAS – Computer Anwendungs Systeme GmbH
+  aliases: ["CAS GmbH", "CAS"]
   url: https://cas.at/
   logo: /assets/images/partners/cas-computer-anwendungs-systeme-gmbh.svg
 - name: Catchgoal GmbH
   url: https://www.catchgoal.com/
   logo: /assets/images/partners/catchgoal-gmbh.png
 - name: CGM Clinical (CompuGroup Medical)
+  aliases: ["CGM (CompuGroup Medical) Clinical", "CGM Clinical", "CGM"]
   url: https://www.cgm.com/
   logo: /assets/images/partners/cgm-clinical-compugroup-medical.svg
 - name: CHASE – COMET Center Linz
+  aliases: ["Chase comet Center Linz"]
   url: https://www.chasecenter.at/
   logo: /assets/images/partners/chase-comet-center-linz.png
 - name: cloudflight GmbH
   url: https://www.cloudflight.io/
   logo: /assets/images/partners/cloudflight-gmbh.png
 - name: COM&TEC
-  url: https://www.comtech.at/
-  logo: /assets/images/partners/comandtec.svg
+  url: https://www.comtec-italia.org/
+  logo: false
 - name: cortEXPlore
   url: https://www.cortexplore.com/
   logo: /assets/images/partners/cortexplore.png
@@ -90,6 +98,7 @@
   url: https://www.doka.com/at/index
   logo: /assets/images/partners/doka.png
 - name: Doppel-N Marketing GmbH
+  aliases: ["Doppel N Marketing GmbH", "Doppel-N GmbH"]
   url: https://doppel-n.at/
   logo: /assets/images/partners/doppel-n-marketing-gmbh.svg
 - name: eBuddies GmbH
@@ -112,6 +121,7 @@
   url: https://www.helloagain.com/
   logo: /assets/images/partners/hello-again-gmbh.svg
 - name: Hermes Bootbau OG
+  aliases: ["Hermes Bootsbaus Gmbh"]
   url: https://www.hermes-bootbau.at/
   logo: false
 - name: Hochschule Karlsruhe (HKA)
@@ -130,7 +140,7 @@
   url: https://www.innoflow.at/
   logo: /assets/images/partners/innoflow.png
 - name: Intelligent Automation GmbH
-  url: https://www.unchained-ia.com/
+  url: https://unchained-ia.com/
 - name: ITPRO – Consulting & Software GmbH
   url: https://www.itpro.at/
   logo: /assets/images/partners/itpro-consulting-and-software-gmbh.svg
@@ -150,6 +160,7 @@
   url: https://www.kunstuni-linz.at/
   logo: /assets/images/partners/kunstuniversitaet-linz.png
 - name: Kuratorium für Verkehrssicherheit (KFV)
+  aliases: ["Kuratorium für Verkehrssicherheit"]
   url: https://www.kfv.at/
   logo: /assets/images/partners/kuratorium-fuer-verkehrssicherheit-kfv.jpg
 - name: Landesjagdverband Niederösterreich
@@ -168,9 +179,11 @@
   url: https://www.lietz.at/
   logo: /assets/images/partners/lietz-gmbh.png
 - name: LIqua – Linzer Institut für qualitative Analysen
+  aliases: ["LIqua Linzer Institut für qualitative Analysen"]
   url: https://liqua.net/liq/
   logo: false
 - name: Vereinsplaner GmbH (formerly LMNOP group)
+  aliases: ["Lmnop group GmbH", "LMNOP"]
   url: http://www.vereinsplaner.at/
   logo: /assets/images/partners/vereinsplaner-gmbh-formerly-lmnop-group.webp
 - name: Medizinische Universität Graz
@@ -187,15 +200,16 @@
   url: https://xflowly.com/de/company/about
   logo: /assets/images/partners/moonshot25.svg
 - name: Mox Innovations GmbH
-  url: https://www.moxvr.net
+  # no url: moxvr.net now redirects to an unrelated domain
   logo: /assets/images/partners/mox-innovations-gmbh.png
 - name: Nationalpark Hohe Tauern
   url: https://hohetauern.at/
   logo: /assets/images/partners/nationalpark-hohe-tauern.svg
 - name: Nextpart Security Intelligence GmbH
-  url: https://www.netpart.de/
+  # no url: netpart.de belongs to the netpart group, not verifiably this partner
   logo: /assets/images/partners/nextpart-security-intelligence-gmbh.svg
 - name: OÖ Gesundheitsholding – MIT Medizininformatik und IT
+  aliases: ["OÖ Gesundheitsholding GmbH"]
   url: https://www.ooeg.at/
   logo: /assets/images/partners/ooe-gesundheitsholding-mit-medizininformatik-und-it.svg
 - name: Österreichisches Institut für angewandte Telekommunikation (ÖIAT)
@@ -215,6 +229,7 @@
   url: https://www.redem.io/
   logo: /assets/images/partners/redem-gmbh.png
 - name: RICO Elastomere Projecting GmbH
+  aliases: ["RICO"]
   url: https://rico.at/
   logo: /assets/images/partners/rico-elastomere-projecting-gmbh.png
 - name: RO-RA Aviation Systems GmbH
