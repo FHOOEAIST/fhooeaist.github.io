@@ -1,7 +1,7 @@
 ---
 lang: en
 title: Merry Christmas 2026
-date: 2026-12-22T09:00:00+01:00
+date: 2026-12-22T08:00:00+01:00
 page_id: news:frohe-weihnachten-2026
 title_image: /assets/images/news/Frohe_Weihnachten_2026_title.jpg
 
